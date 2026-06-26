@@ -1,0 +1,44 @@
+{
+  "name": "@bhaveshbhardwaj7/adbis-live-client",
+  "version": "3.1.0",
+  "description": "ADBIS real-time breach detection SDK with admin widget and dashboard integration",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "adbis-live": "dist/cli.js"
+  },
+  "exports": {
+    ".": "./dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc -b --force tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "dev": "tsx watch src/index.ts",
+    "test": "node --test dist/**/*.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "cybersecurity",
+    "adbis",
+    "threatdetection",
+    "devsecops",
+    "zerotrust",
+    "infosec",
+    "websecurity",
+    "botdetection",
+    "honeypot",
+    "incidentresponse",
+    "realtime"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@bhaveshbhardwaj7/adbis-shared": "3.1.0"
+  }
+}
